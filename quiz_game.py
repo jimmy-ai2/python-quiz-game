@@ -41,6 +41,81 @@ def run_quiz():
             ],
             "answer": "C",
         },
+        {
+            "question": "Which built-in function returns the length of a list?",
+            "options": ["A) size()", "B) count()", "C) len()", "D) length()"],
+            "answer": "C",
+        },
+        {
+            "question": "What will `bool(0)` evaluate to in Python?",
+            "options": ["A) True", "B) None", "C) 0", "D) False"],
+            "answer": "D",
+        },
+        {
+            "question": "Which loop is guaranteed to execute at least once?",
+            "options": [
+                "A) for loop",
+                "B) while loop",
+                "C) Python has no such loop",
+                "D) do-while loop",
+            ],
+            "answer": "C",
+        },
+        {
+            "question": "How do you add an item to the end of a list in Python?",
+            "options": [
+                "A) list.add()",
+                "B) list.append()",
+                "C) list.push()",
+                "D) list.insert()",
+            ],
+            "answer": "B",
+        },
+        {
+            "question": "What keyword is used to handle exceptions in Python?",
+            "options": ["A) catch", "B) error", "C) rescue", "D) except"],
+            "answer": "D",
+        },
+        {
+            "question": "What is the output of `print(10 // 3)`?",
+            "options": ["A) 3.33", "B) 4", "C) 3", "D) 1"],
+            "answer": "C",
+        },
+        {
+            "question": "Which of these is used to define a class in Python?",
+            "options": ["A) def", "B) class", "C) object", "D) struct"],
+            "answer": "B",
+        },
+        {
+            "question": "What does `range(5)` produce?",
+            "options": [
+                "A) [1, 2, 3, 4, 5]",
+                "B) [0, 1, 2, 3, 4, 5]",
+                "C) [0, 1, 2, 3, 4]",
+                "D) [1, 2, 3, 4]",
+            ],
+            "answer": "C",
+        },
+        {
+            "question": "Which method removes and returns the last item in a list?",
+            "options": [
+                "A) list.delete()",
+                "B) list.remove()",
+                "C) list.pop()",
+                "D) list.discard()",
+            ],
+            "answer": "C",
+        },
+        {
+            "question": "What is the correct way to open a file for reading in Python?",
+            "options": [
+                "A) open('file.txt', 'w')",
+                "B) open('file.txt', 'r')",
+                "C) open('file.txt', 'x')",
+                "D) open('file.txt', 'a')",
+            ],
+            "answer": "B",
+        },
     ]
 
     # Choice to play
