@@ -1,12 +1,12 @@
-# 🎯 Python Quiz Game
+# Python Quiz Game
 
 A beginner-friendly command-line quiz game that tests Python fundamentals knowledge. Players answer multiple-choice questions and receive instant feedback, a final score, and a performance rating at the end.
 
 ---
 
-## ✨ Features
+## Features
 
-- **Multiple-Choice Format:** Seven Python fundamentals questions, each with four labeled options (A–D), keeping the experience structured and familiar.
+- **Multiple-Choice Format:** Multiple Python fundamentals questions, each with four labeled options (A–D), keeping the experience structured and familiar.
 - **Input Validation:** Rejects invalid entries and re-prompts the user until a valid option (A, B, C, or D) is provided — no crashes on bad input.
 - **Instant Feedback:** Displays a ✅ for correct answers or an ❌ with the correct answer revealed for wrong ones, so players learn as they go.
 - **Score Tracking:** Maintains a running score throughout the session and calculates a final accuracy percentage upon completion.
@@ -15,7 +15,7 @@ A beginner-friendly command-line quiz game that tests Python fundamentals knowle
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Python 3:** Core language powering all game logic, input handling, and output formatting.
   - **`input()` / `print()`:** Drive the entire CLI interaction loop.
@@ -26,7 +26,7 @@ A beginner-friendly command-line quiz game that tests Python fundamentals knowle
 
 ---
 
-## 📖 How to Use
+## How to Use
 
 1. **Run the Script:** Execute the file from your terminal with `python quiz_game.py`.
 2. **Opt In:** Type `Yes` when prompted to begin the quiz.
@@ -36,7 +36,7 @@ A beginner-friendly command-line quiz game that tests Python fundamentals knowle
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - **Question Bank Expansion:** Add more questions covering additional Python topics like loops, OOP, and error handling.
 - **Difficulty Levels:** Introduce Easy, Medium, and Hard tiers so players can progress as their skills improve.
