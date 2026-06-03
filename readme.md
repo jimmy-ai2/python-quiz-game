@@ -32,7 +32,7 @@ A beginner-friendly command-line quiz game that tests Python fundamentals knowle
 2. **Opt In:** Type `Yes` when prompted to begin the quiz.
 3. **Answer Questions:** For each question, enter `A`, `B`, `C`, or `D` and press Enter.
 4. **Review Feedback:** Read the instant response after each answer to track your understanding.
-5. **See Your Results:** After all seven questions, your final score, accuracy rate, and performance message will be displayed.
+5. **See Your Results:** After all the questions, your final score, accuracy rate, and performance message will be displayed.
 
 ---
 
